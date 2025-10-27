@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hi, I'm Youssef El Gaml
 
-<!--
-**Youssefmo0512/Youssefmo0512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎨 **Front-End Web Developer**  
+💻 I build responsive, interactive, and user-friendly websites using modern web technologies.  
+🚀 Passionate about turning creative ideas into clean, functional web experiences.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 About Me
+- 💡 I enjoy creating dynamic and visually appealing web interfaces.  
+- 🌱 Currently learning **React.js** and improving my **UI/UX** skills.  
+- 🧰 My Tech Stack:  
+  **HTML | CSS | JavaScript | Bootstrap | React | Git & GitHub**
+- ⚡ I love solving problems and constantly improving my code quality.  
+
+---
+
+### 📂 Featured Projects
+- 🛒 [E-Commerce Website](https://youssefmo0512.github.io/E-Commerce/) – A modern, fully responsive online store.  
+- 🌮 [Food Truck Website](https://youssefmo0512.github.io/Food-Truck/) – A stylish landing page for a food business.  
+- 🌦️ [Weather App](https://youssefmo0512.github.io/weather/) – Real-time weather forecast using API.
+
+---
+
+### 📫 Connect With Me
+- 💼 [LinkedIn](www.linkedin.com/in/youssef-mohamed-935b1138b)  
+- 🌐 [Portfolio](https://youssefmo0512.github.io/my-portfolio/)  
+- 📧 **youssefmo316@gmail.com@gmail.com**
+
+---
+
+⭐️ *"Code. Create. Improve. Repeat."*
