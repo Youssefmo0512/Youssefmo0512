@@ -25,7 +25,7 @@
 ### 📫 Connect With Me
 - 💼 [LinkedIn](www.linkedin.com/in/youssef-mohamed-935b1138b)  
 - 🌐 [Portfolio](https://youssefmo0512.github.io/my-portfolio/)  
-- 📧 **youssefmo316@gmail.com@gmail.com**
+- 📧 **youssefmo316@gmail.com**
 
 ---
 
